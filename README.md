@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.svg" width="150" alt="Memory Matrix">
+  <img src="public/cover.jpeg" width="600" alt="Memory Matrix">
 </p>
 
 # Memory Matrix
